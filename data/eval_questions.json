@@ -1,0 +1,63 @@
+[
+  {
+    "id": "Q01",
+    "question": "What follow-up is recommended after changing hypertension medication?",
+    "relevant_doc_ids": ["HYP-04", "HYP-01", "HYP-03"],
+    "expected_keywords": ["follow", "four", "weeks", "medication", "blood", "pressure"]
+  },
+  {
+    "id": "Q02",
+    "question": "What routine screening should adults with type 2 diabetes receive?",
+    "relevant_doc_ids": ["DIAB-03", "DIAB-01", "DIAB-05"],
+    "expected_keywords": ["foot", "kidney", "albumin", "retinal", "A1C", "diabetes"]
+  },
+  {
+    "id": "Q03",
+    "question": "When should an asthma patient be referred for emergency care?",
+    "relevant_doc_ids": ["ASTH-05", "ASTH-03", "ASTH-04"],
+    "expected_keywords": ["emergency", "severe", "exacerbation", "bronchodilator", "cyanosis", "exhaustion"]
+  },
+  {
+    "id": "Q04",
+    "question": "What must staff do after a possible privacy incident?",
+    "relevant_doc_ids": ["PRIV-04", "PRIV-01", "PRIV-03"],
+    "expected_keywords": ["privacy", "reported", "risk", "mitigate", "notification", "incident"]
+  },
+  {
+    "id": "Q05",
+    "question": "Which specimen problems can cause laboratory rejection?",
+    "relevant_doc_ids": ["LAB-02", "LAB-01", "LAB-03"],
+    "expected_keywords": ["unlabeled", "container", "volume", "hemolysis", "transport", "specimen"]
+  },
+  {
+    "id": "Q06",
+    "question": "Which red flag symptoms require emergency triage?",
+    "relevant_doc_ids": ["TRI-01", "TRI-02", "TRI-04"],
+    "expected_keywords": ["chest", "pain", "stroke", "shortness", "bleeding", "unstable"]
+  },
+  {
+    "id": "Q07",
+    "question": "What information is required during a telehealth visit?",
+    "relevant_doc_ids": ["TEL-01", "TEL-04", "TEL-05"],
+    "expected_keywords": ["identity", "location", "consent", "technology", "documentation", "telehealth"]
+  },
+  {
+    "id": "Q08",
+    "question": "What medication safety steps are needed for high-alert medications?",
+    "relevant_doc_ids": ["MED-02", "MED-01", "MED-03"],
+    "expected_keywords": ["high", "alert", "double", "checks", "labeling", "dose"]
+  },
+  {
+    "id": "Q09",
+    "question": "When should chronic kidney disease patients be referred to nephrology?",
+    "relevant_doc_ids": ["CKD-03", "CKD-01", "CKD-02"],
+    "expected_keywords": ["nephrology", "declining", "eGFR", "albuminuria", "hypertension", "advanced"]
+  },
+  {
+    "id": "Q10",
+    "question": "What infection control steps are required between patients?",
+    "relevant_doc_ids": ["INF-03", "INF-01", "INF-02"],
+    "expected_keywords": ["disinfected", "patients", "contact", "surfaces", "equipment", "hand"]
+  }
+]
+

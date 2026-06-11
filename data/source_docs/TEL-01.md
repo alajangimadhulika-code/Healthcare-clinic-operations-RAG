@@ -1,0 +1,21 @@
+# Telehealth Workflow Source 1
+
+**Document ID:** TEL-01
+**Domain:** Healthcare Clinic Operations
+**Topic Keywords:** telehealth, remote, video, consent, identity, follow-up
+
+## Purpose
+This document supports clinic staff who need consistent, evidence-informed operational guidance for telehealth workflow.
+
+## Primary Guidance
+Telehealth visits require identity verification, patient location confirmation, consent, and documentation of technology limitations.
+
+## Supporting Details
+Remote encounters are appropriate for stable chronic disease follow-up, medication review, results counseling, and minor acute concerns.
+Patients with red-flag symptoms should be redirected to in-person evaluation, urgent care, or emergency services.
+
+## Documentation Requirements
+The care team should record the assessment, patient-specific risks, education provided, and any escalation decision. The record should use clear language so another clinician can understand the decision later.
+
+## Quality Check
+Supervisors should audit a small sample of encounters each month for complete documentation and alignment with this telehealth workflow guidance.
